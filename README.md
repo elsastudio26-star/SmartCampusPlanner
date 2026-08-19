@@ -76,6 +76,5 @@
 
 > 아래에 GitHub Pages로 배포한 주소를 넣어주세요.
 
-- 실행 URL: `여기에 GitHub Pages URL을 입력하세요`
+- 실행 URL: https://elsastudio26-star.github.io/SmartCampusPlanner/
 
-예시: `https://your-username.github.io/smart-campus-planner/`
