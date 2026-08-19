@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Campus Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Campus Planner</h1>
+
+    <div class="add-todo">
+      <input type="text" id="todo-input" placeholder="할 일을 입력하세요" />
+
+      <select id="category-select">
+        <option value="학과">학과</option>
+        <option value="동아리">동아리</option>
+        <option value="개인">개인</option>
+      </select>
+
+      <select id="priority-select">
+        <option value="상">상</option>
+        <option value="중" selected>중</option>
+        <option value="하">하</option>
+      </select>
+
+      <input type="date" id="due-date-input" />
+
+      <button id="add-btn">추가</button>
+    </div>
+
+
+    <div class="progress-area">
+      <span id="progress-text">완료율: 0%</span>
+      <div class="progress-bar-bg">
+        <div id="progress-bar" class="progress-bar-fill"></div>
+      </div>
+    </div>
+
+    <ul id="todo-list"></ul>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
